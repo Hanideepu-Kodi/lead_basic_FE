@@ -34,3 +34,12 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## Future Integration Steps (ai-sales-dr2)
+- Replace mock API calls with the `ai-sales-dr2` backend endpoints and auth-aware fetch wrapper.
+- Map lead fields to the existing database schema (`lead`, `lead_gen_info`, `lead_notes`, `lead_urls`, etc.).
+- Move this UI into the main app shell/sidebar layout and reuse shared components.
+- Align with the app’s global theme tokens, typography, and button styles.
+- Wire routing into existing navigation (e.g.,`/sdr-outreach`).
+- Add role-based access controls and audit logging for lead updates.
+- Add loading, error, and empty states consistent with current UX.
